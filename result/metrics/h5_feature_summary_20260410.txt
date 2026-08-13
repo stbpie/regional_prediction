@@ -1,0 +1,155 @@
+﻿H5 AUTO FEATURE SELECTION SUMMARY
+ind_date: 20260410
+model_dir: model/model_260410
+
+Selected Features by Local
+--------------------------------------------------------------------------------
+[강원특별자치도]
+  selected_features: 가계대출신규금리, M2, 분양물량, 기준금리
+  rmse: 0.350264, mae: 0.276530, direction_acc: 0.544819, final_score: 0.321550, folds: 3
+
+[경기도]
+  selected_features: 가계대출신규금리, M2, 분양물량, 기준금리
+  rmse: 0.305517, mae: 0.249741, direction_acc: 0.586184, final_score: 0.487807, folds: 3
+
+[경상남도]
+  selected_features: 가계대출신규금리, M2, 주거용건물공사비지수, m2당가, 기준금리
+  rmse: 0.260375, mae: 0.199726, direction_acc: 0.579926, final_score: 0.473017, folds: 3
+
+[경상북도]
+  selected_features: 가계대출신규금리, M2, 나스닥
+  rmse: 0.304845, mae: 0.246262, direction_acc: 0.561932, final_score: 0.522034, folds: 3
+
+[광주광역시]
+  selected_features: 가계대출신규금리, M2, 분양물량, 기준금리
+  rmse: 0.343935, mae: 0.321998, direction_acc: 0.442256, final_score: 0.486315, folds: 3
+
+[대구광역시]
+  selected_features: 가계대출신규금리, m2당가, 분양물량
+  rmse: 0.203002, mae: 0.163958, direction_acc: 0.472503, final_score: 0.330235, folds: 3
+
+[대전광역시]
+  selected_features: 가계대출신규금리, m2당가, 분양물량
+  rmse: 0.259167, mae: 0.227574, direction_acc: 0.464242, final_score: 0.442814, folds: 3
+
+[부산광역시]
+  selected_features: 가계대출신규금리, 나스닥, m2당가, 분양물량, 기준금리
+  rmse: 0.266877, mae: 0.209890, direction_acc: 0.486806, final_score: 0.409083, folds: 3
+
+[서울특별시]
+  selected_features: 가계대출신규금리, M2, 분양물량, 기준금리
+  rmse: 0.377944, mae: 0.313249, direction_acc: 0.713737, final_score: 0.413181, folds: 3
+
+[세종특별자치시]
+  selected_features: 가계대출신규금리, M2, 나스닥, 주거용건물공사비지수
+  score: not available
+
+[울산광역시]
+  selected_features: 가계대출신규금리, m2당가, 분양물량
+  rmse: 0.246575, mae: 0.211753, direction_acc: 0.598182, final_score: 0.436953, folds: 3
+
+[인천광역시]
+  selected_features: 가계대출신규금리, 나스닥, 주거용건물공사비지수, m2당가, 분양물량, 기준금리
+  rmse: 0.201407, mae: 0.154697, direction_acc: 0.570894, final_score: 0.415566, folds: 3
+
+[전라남도]
+  selected_features: 가계대출신규금리, M2, 분양물량, 기준금리
+  rmse: 0.409294, mae: 0.323320, direction_acc: 0.535165, final_score: 0.359444, folds: 3
+
+[전라북도]
+  selected_features: 가계대출신규금리, M2, 나스닥
+  rmse: 0.348130, mae: 0.279022, direction_acc: 0.611094, final_score: 0.376779, folds: 3
+
+[제주도]
+  selected_features: 가계대출신규금리, M2, 주거용건물공사비지수, m2당가, 기준금리
+  rmse: 0.460430, mae: 0.394130, direction_acc: 0.402357, final_score: 0.452675, folds: 3
+
+[충청남도]
+  selected_features: 가계대출신규금리, M2, 주거용건물공사비지수, m2당가, 기준금리
+  rmse: 0.224573, mae: 0.179005, direction_acc: 0.536987, final_score: 0.484278, folds: 3
+
+[충청북도]
+  selected_features: 가계대출신규금리, M2, 분양물량, 기준금리
+  rmse: 0.324793, mae: 0.257941, direction_acc: 0.549128, final_score: 0.409438, folds: 3
+
+Top-3 Candidates by Local
+--------------------------------------------------------------------------------
+[강원특별자치도]
+  rank 1 | feats: 가계대출신규금리|M2|분양물량|기준금리 | rmse: 0.350264 | mae: 0.276530 | da: 0.544819 | score: 0.321550
+  rank 2 | feats: 가계대출신규금리|M2|주거용건물공사비지수|m2당가|기준금리 | rmse: 0.437166 | mae: 0.342877 | da: 0.556977 | score: 0.375646
+  rank 3 | feats: 가계대출신규금리|M2|나스닥 | rmse: 0.434041 | mae: 0.353482 | da: 0.552469 | score: 0.378325
+
+[경기도]
+  rank 1 | feats: 가계대출신규금리|M2|분양물량|기준금리 | rmse: 0.305517 | mae: 0.249741 | da: 0.586184 | score: 0.487807
+  rank 2 | feats: 가계대출신규금리|M2|주거용건물공사비지수|m2당가|기준금리 | rmse: 0.331920 | mae: 0.253385 | da: 0.612795 | score: 0.506927
+  rank 3 | feats: 가계대출신규금리|나스닥|주거용건물공사비지수|m2당가|분양물량|기준금리 | rmse: 0.360910 | mae: 0.271695 | da: 0.591072 | score: 0.546533
+
+[경상남도]
+  rank 1 | feats: 가계대출신규금리|M2|주거용건물공사비지수|m2당가|기준금리 | rmse: 0.260375 | mae: 0.199726 | da: 0.579926 | score: 0.473017
+  rank 2 | feats: 가계대출신규금리|M2|나스닥 | rmse: 0.253571 | mae: 0.213154 | da: 0.557346 | score: 0.480636
+  rank 3 | feats: 가계대출신규금리|M2|분양물량|기준금리 | rmse: 0.298434 | mae: 0.221375 | da: 0.546497 | score: 0.531196
+
+[경상북도]
+  rank 1 | feats: 가계대출신규금리|M2|나스닥 | rmse: 0.304845 | mae: 0.246262 | da: 0.561932 | score: 0.522034
+  rank 2 | feats: 가계대출신규금리|M2|분양물량|기준금리 | rmse: 0.329534 | mae: 0.258759 | da: 0.516288 | score: 0.561273
+  rank 3 | feats: 가계대출신규금리|M2|주거용건물공사비지수|m2당가|기준금리 | rmse: 0.348824 | mae: 0.268266 | da: 0.570770 | score: 0.573729
+
+[광주광역시]
+  rank 1 | feats: 가계대출신규금리|M2|분양물량|기준금리 | rmse: 0.343935 | mae: 0.321998 | da: 0.442256 | score: 0.486315
+  rank 2 | feats: 가계대출신규금리|나스닥|m2당가|분양물량|기준금리 | rmse: 0.357938 | mae: 0.297638 | da: 0.327677 | score: 0.508141
+  rank 3 | feats: 가계대출신규금리|나스닥|분양물량|기준금리 | rmse: 0.435142 | mae: 0.382542 | da: 0.314949 | score: 0.600319
+
+[대구광역시]
+  rank 1 | feats: 가계대출신규금리|m2당가|분양물량 | rmse: 0.203002 | mae: 0.163958 | da: 0.472503 | score: 0.330235
+  rank 2 | feats: 가계대출신규금리|나스닥|m2당가|분양물량|기준금리 | rmse: 0.255481 | mae: 0.225950 | da: 0.445567 | score: 0.402961
+  rank 3 | feats: 가계대출신규금리|M2|주거용건물공사비지수|m2당가|기준금리 | rmse: 0.285930 | mae: 0.244692 | da: 0.458810 | score: 0.431263
+
+[대전광역시]
+  rank 1 | feats: 가계대출신규금리|m2당가|분양물량 | rmse: 0.259167 | mae: 0.227574 | da: 0.464242 | score: 0.442814
+  rank 2 | feats: 가계대출신규금리|M2|주거용건물공사비지수|m2당가|기준금리 | rmse: 0.295290 | mae: 0.249140 | da: 0.479461 | score: 0.481144
+  rank 3 | feats: 가계대출신규금리|나스닥|주거용건물공사비지수|m2당가|분양물량|기준금리 | rmse: 0.287598 | mae: 0.239552 | da: 0.417508 | score: 0.482063
+
+[부산광역시]
+  rank 1 | feats: 가계대출신규금리|나스닥|m2당가|분양물량|기준금리 | rmse: 0.266877 | mae: 0.209890 | da: 0.486806 | score: 0.409083
+  rank 2 | feats: 가계대출신규금리|나스닥|m2당가 | rmse: 0.260298 | mae: 0.204924 | da: 0.449074 | score: 0.409179
+  rank 3 | feats: 가계대출신규금리|m2당가|분양물량 | rmse: 0.330388 | mae: 0.271951 | da: 0.540257 | score: 0.477437
+
+[서울특별시]
+  rank 1 | feats: 가계대출신규금리|M2|분양물량|기준금리 | rmse: 0.377944 | mae: 0.313249 | da: 0.713737 | score: 0.413181
+  rank 2 | feats: 가계대출신규금리|M2|주거용건물공사비지수|m2당가|기준금리 | rmse: 0.428380 | mae: 0.311583 | da: 0.744579 | score: 0.436823
+  rank 3 | feats: 가계대출신규금리|m2당가|분양물량 | rmse: 0.538602 | mae: 0.312298 | da: 0.802788 | score: 0.492100
+
+[울산광역시]
+  rank 1 | feats: 가계대출신규금리|m2당가|분양물량 | rmse: 0.246575 | mae: 0.211753 | da: 0.598182 | score: 0.436953
+  rank 2 | feats: 가계대출신규금리|M2|주거용건물공사비지수|m2당가|기준금리 | rmse: 0.253532 | mae: 0.205114 | da: 0.563434 | score: 0.445837
+  rank 3 | feats: 가계대출신규금리|나스닥|주거용건물공사비지수|m2당가|분양물량|기준금리 | rmse: 0.368130 | mae: 0.305719 | da: 0.593266 | score: 0.607010
+
+[인천광역시]
+  rank 1 | feats: 가계대출신규금리|나스닥|주거용건물공사비지수|m2당가|분양물량|기준금리 | rmse: 0.201407 | mae: 0.154697 | da: 0.570894 | score: 0.415566
+  rank 2 | feats: 가계대출신규금리|M2|주거용건물공사비지수|m2당가|기준금리 | rmse: 0.216667 | mae: 0.175880 | da: 0.649083 | score: 0.432076
+  rank 3 | feats: 가계대출신규금리|나스닥|m2당가 | rmse: 0.248155 | mae: 0.190377 | da: 0.569697 | score: 0.492170
+
+[전라남도]
+  rank 1 | feats: 가계대출신규금리|M2|분양물량|기준금리 | rmse: 0.409294 | mae: 0.323320 | da: 0.535165 | score: 0.359444
+  rank 2 | feats: 가계대출신규금리|M2|나스닥 | rmse: 0.471237 | mae: 0.377354 | da: 0.546417 | score: 0.399058
+  rank 3 | feats: 가계대출신규금리|M2|나스닥|기준금리 | rmse: 0.484025 | mae: 0.390808 | da: 0.566506 | score: 0.404374
+
+[전라북도]
+  rank 1 | feats: 가계대출신규금리|M2|나스닥 | rmse: 0.348130 | mae: 0.279022 | da: 0.611094 | score: 0.376779
+  rank 2 | feats: 가계대출신규금리|M2|분양물량|기준금리 | rmse: 0.351543 | mae: 0.286500 | da: 0.467892 | score: 0.410368
+  rank 3 | feats: 가계대출신규금리|M2|나스닥|기준금리 | rmse: 0.422168 | mae: 0.362307 | da: 0.539417 | score: 0.464888
+
+[제주도]
+  rank 1 | feats: 가계대출신규금리|M2|주거용건물공사비지수|m2당가|기준금리 | rmse: 0.460430 | mae: 0.394130 | da: 0.402357 | score: 0.452675
+  rank 2 | feats: 가계대출신규금리|M2|나스닥|기준금리 | rmse: 0.603007 | mae: 0.546943 | da: 0.402357 | score: 0.564758
+  rank 3 | feats: 가계대출신규금리|나스닥|m2당가 | rmse: 0.691888 | mae: 0.619963 | da: 0.421212 | score: 0.624409
+
+[충청남도]
+  rank 1 | feats: 가계대출신규금리|M2|주거용건물공사비지수|m2당가|기준금리 | rmse: 0.224573 | mae: 0.179005 | da: 0.536987 | score: 0.484278
+  rank 2 | feats: 가계대출신규금리|M2|분양물량|기준금리 | rmse: 0.230968 | mae: 0.182549 | da: 0.541639 | score: 0.493275
+  rank 3 | feats: 가계대출신규금리|M2|나스닥|주거용건물공사비지수|분양물량 | rmse: 0.257970 | mae: 0.212885 | da: 0.516296 | score: 0.552390
+
+[충청북도]
+  rank 1 | feats: 가계대출신규금리|M2|분양물량|기준금리 | rmse: 0.324793 | mae: 0.257941 | da: 0.549128 | score: 0.409438
+  rank 2 | feats: 가계대출신규금리|M2|나스닥|주거용건물공사비지수|분양물량 | rmse: 0.326981 | mae: 0.273250 | da: 0.501684 | score: 0.427224
+  rank 3 | feats: 가계대출신규금리|나스닥|주거용건물공사비지수|m2당가|분양물량|기준금리 | rmse: 0.384007 | mae: 0.256049 | da: 0.564432 | score: 0.442429
